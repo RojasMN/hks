@@ -1,12 +1,12 @@
 # Hierarchical Kolmogorov-Smirnov (HKS) Test
 
-Python and R code designed for performing Hierarchical (Nested) Kolmogorov-Smirnov (KS) and Anderson-Darling (AD) tests. It addresses the critical statistical challenge of pseudoreplication in grouped or nested datasets (e.g., multiple neurons recorded from the same animal).
+Python and R code designed for performing Hierarchical (Nested) Kolmogorov-Smirnov (KS) test. It addresses the critical statistical challenge of pseudoreplication in grouped or nested datasets (e.g., multiple neurons recorded from the same animal).
 
 ---
 
 ## The Problem: Pseudoreplication in Nested Data
 
-Standard statistical tests assume complete independence across all data points. In biological and experimental settings, data is frequently hierarchical—such as recording multiple cells across a handful of subjects. 
+Standard statistical tests assume complete independence across all data points. In biological and experimental settings, data is frequently hierarchical (such as recording multiple cells across a handful of subjects). 
 
 Pooling all measurements treats dependent observations as independent samples, artificially inflating the sample size. This results in severe type I error inflation, leading to false positives where significant differences are detected solely due to correlated within-subject measurements.
 
